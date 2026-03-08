@@ -1,0 +1,140 @@
+:root {
+  font-family: "IBM Plex Sans", "Segoe UI", sans-serif;
+  color: #15202a;
+  background: radial-gradient(circle at 0% 0%, #fff3d9 0%, #f7fbff 38%, #eef6ee 100%);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+.app-shell {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 1.5rem 1rem 2rem;
+}
+
+.hero {
+  margin-bottom: 1.2rem;
+}
+
+.kicker {
+  display: inline-block;
+  margin: 0 0 0.5rem;
+  padding: 0.2rem 0.55rem;
+  border-radius: 999px;
+  background: #ffecd1;
+  color: #8a4b00;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+}
+
+.hero h1 {
+  margin: 0;
+  font-size: clamp(1.8rem, 3vw, 2.5rem);
+}
+
+.hero p {
+  margin-top: 0.35rem;
+  color: #385168;
+}
+
+.status {
+  margin: 0.5rem 0;
+  padding: 0.55rem 0.75rem;
+  border-radius: 10px;
+  font-weight: 500;
+}
+
+.status.error {
+  color: #8d1d16;
+  background: #ffe3de;
+}
+
+.status.success {
+  color: #0f5c3a;
+  background: #dff5e8;
+}
+
+.grid {
+  display: grid;
+  gap: 1rem;
+}
+
+.snapshot-grid {
+  grid-template-columns: repeat(auto-fit, minmax(165px, 1fr));
+}
+
+.form-grid {
+  margin-top: 1rem;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+}
+
+.card {
+  background: rgba(255, 255, 255, 0.9);
+  border-radius: 14px;
+  padding: 1rem;
+  border: 1px solid #d7e3ef;
+  box-shadow: 0 8px 24px rgba(21, 32, 42, 0.06);
+  animation: rise 320ms ease both;
+}
+
+.metric-card h2 {
+  margin: 0;
+  text-transform: capitalize;
+  font-size: 0.9rem;
+  color: #30475b;
+}
+
+.metric-card p {
+  margin: 0.45rem 0 0;
+  font-size: 1.75rem;
+  font-weight: 700;
+  color: #0d2236;
+}
+
+.card h3 {
+  margin: 0 0 0.65rem;
+}
+
+input,
+textarea,
+select,
+button {
+  width: 100%;
+  border-radius: 8px;
+  border: 1px solid #cad8e8;
+  padding: 0.52rem 0.6rem;
+  font: inherit;
+  margin-top: 0.45rem;
+}
+
+button {
+  margin-top: 0.8rem;
+  background: linear-gradient(135deg, #ff9d3b, #f57736);
+  color: white;
+  border: 0;
+  cursor: pointer;
+  font-weight: 700;
+}
+
+button:hover {
+  filter: brightness(1.05);
+}
+
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

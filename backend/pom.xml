@@ -1,0 +1,29 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+    <groupId>com.claiminsight360</groupId>
+    <artifactId>claiminsight360</artifactId>
+    <version>1.0.0</version>
+    <packaging>pom</packaging>
+    <name>claiminsight360-microservices</name>
+
+    <modules>
+        <module>api-gateway</module>
+        <module>identity-service</module>
+        <module>ingestion-service</module>
+        <module>metrics-service</module>
+        <module>fraud-service</module>
+        <module>denial-service</module>
+        <module>operations-service</module>
+        <module>cost-service</module>
+        <module>dashboard-service</module>
+        <module>notifications-service</module>
+    </modules>
+
+    <properties>
+        <java.version>21</java.version>
+        <spring-boot.version>3.3.5</spring-boot.version>
+    </properties>
+</project>
+
